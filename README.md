@@ -1,5 +1,7 @@
 # arguframe
 
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+
 [![PyPI version](https://img.shields.io/pypi/v/arguframe.svg)](https://pypi.org/project/arguframe/)
 [![License](https://img.shields.io/pypi/l/arguframe.svg)](LICENSE)
 [![Python](https://img.shields.io/pypi/py3/arguframe.svg)](https://pypi.org/project/arguframe/)
@@ -16,7 +18,7 @@ Transform code TODO/FIXME annotations into structured argumentation frameworks.
 ## 安装
 
 ```bash
-pip install arguframe
+pip install "git+https://github.com/zkzWilliamzhou/arguframe.git"
 ```
 
 ## 使用
